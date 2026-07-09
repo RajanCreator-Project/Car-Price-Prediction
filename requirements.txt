@@ -2,4 +2,4 @@ seaborn
 pandas
 numpy
 scikit-learn
-xgboots
+xgboost
